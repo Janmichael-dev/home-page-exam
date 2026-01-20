@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="images/logo.jpg">
+  <title>Zacary Secret Collection</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="images/logo.jpg" alt="Logo" class="logo">
+      Zacary Secret Collection
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#featured">Featured</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="hero" class="hero">
+  <div class="container">
+    <div class="row align-items-center text-center text-lg-start">
+      <div class="col-lg-6">
+        <h1 class="fw-bold display-3 mb-3">Luxury in Every Drop</h1>
+        <p class="lead text-light mb-4">
+          Premium fragrances crafted with elegance and mystery.
+        </p>
+        <a href="#featured" class="btn btn-gold btn-lg">Shop Collection</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div id="perfumeCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded-4 shadow">
+        <div class="carousel-item active">
+          <img src="images/corousel1.png" class="d-block w-100" alt="Perfume Collection 1">
+        </div>
+        <div class="carousel-item">
+          <img src="images/perfume2.webp" class="d-block w-100" alt="Perfume Collection 2">
+        </div>
+        <div class="carousel-item">
+          <img src="images/corousel3.jpg" class="d-block w-100" alt="Perfume Collection 3">
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#perfumeCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#perfumeCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="featured" class="py-5">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-5 display-5">Featured Collection</h2>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img src="images/goldenrose.avif" class="card-img-top" alt="Golden Rose">
+          <div class="card-body">
+            <h5>Golden Rose</h5>
+            <p>Floral elegance with luxury notes.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">$89</span>
+              <button class="btn btn-gold btn-sm">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img src="images/4Noir-Cedar.png" class="card-img-top" alt="Noir Cedar">
+          <div class="card-body">
+            <h5>Noir Cedar</h5>
+            <p>Deep woody fragrance.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">$95</span>
+              <button class="btn btn-gold btn-sm">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img src="images/citrusroyal.jpg" class="card-img-top" alt="Citrus Royale">
+          <div class="card-body">
+            <h5>Citrus Royale</h5>
+            <p>Fresh citrus with warmth.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">$79</span>
+              <button class="btn btn-gold btn-sm">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="container text-center">
+    <p class="mb-3">© 2026 Zacary Secret Collection. All rights reserved.</p>
+    <div class="d-flex justify-content-center gap-3">
+      <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
